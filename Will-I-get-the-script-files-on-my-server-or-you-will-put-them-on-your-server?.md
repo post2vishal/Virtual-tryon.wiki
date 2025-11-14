@@ -1,0 +1,1 @@
+With our lifetime license feature you will get files on your server, which you can edit as per your site look and feel.
