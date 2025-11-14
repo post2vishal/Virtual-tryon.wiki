@@ -1,3 +1,3 @@
-© 2007 - 2016 Softsol Consulting Originally hosted at https://thesoftsol.com 
+© 2007 - 2016 Softsol Consulting Originally hosted at https://thesoftsol.com the Originaltor and Leader in Made in India TryOn Technologies from 2009 and selling to Lenskart.com and thousands of other Globally.
 
 For any Customization Work and State of the ART AI Driven Tryon Technology for Augmented Retail book an Appointment by sending an Email along with your Company Name: officialmarketingdoctor@gmail.com
