@@ -1,0 +1,1 @@
+Originally hosted at https://thesoftsol.com from 2009 to 2020.
