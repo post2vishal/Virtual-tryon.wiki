@@ -1,0 +1,1 @@
+Of course yes, You can use lightbox codes with the Virtual Try On application and can open it in Lightbox, fancybox or any other javascript popups.
