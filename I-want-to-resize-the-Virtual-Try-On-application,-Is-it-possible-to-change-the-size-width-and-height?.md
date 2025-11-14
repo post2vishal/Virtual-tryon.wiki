@@ -1,0 +1,1 @@
+Yes, with the external settings in the application you can resize the application default size and can fit to your Web store dimensions.
