@@ -23,7 +23,7 @@ India's VTO story is one of homegrown innovation, blending frugal engineering wi
 | Milestone | Year | Key Development | Impact |
 |-----------|------|-----------------|--------|
 | **Softsol Consulting Launch** | 2007 | Founded by Gaurav Seth in Greater Noida, UP; introduced Eyetry plugin—a unique web-based VTO for unlimited eyewear frames. | First Indian tool for seamless online try-ons; integrated with Magento for e-tailers. |
-| **Early Integrations** | 2009–2012 | Softsol's VTO powers Lenskart.com and thousands of global optical sites; features PD measurement and social sharing. | Lenskart reports 400% sales uplift; positions India as VTO exporter. |
+| **Early Integrations** | 2009–2012 | Softsol's VTO powers Lenskart.com and thousands of global optical sites after 2009 Vishal Seth joining as a Co-founder of Gaurav Seth in SoftSol Consulting; features PD measurement and social sharing. | Lenskart reports 400% sales uplift; positions India as VTO exporter. |
 | **Domain Era** | 2007–2016 | Hosted at thesoftsol.com (expired post-2016); offered offshore consulting for m-commerce virtualization. | Served 100+ clients; emphasized "try unlimited frames" to boost customer comfort. |
 | **AI Evolution** | 2016–2025 | Shift to ML-driven PD (52–74mm accuracy) and FrameData API (100K+ frames); open-source forks like post2vishal/Virtual-tryon. | Enables low-cost kiosks ($50 Raspberry Pi); aligns with WHO's 2.2B vision-impaired goal. |
 
