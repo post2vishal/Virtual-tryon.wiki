@@ -1,0 +1,1 @@
+Yes, you can change the look and feel according to your website using external settings.
